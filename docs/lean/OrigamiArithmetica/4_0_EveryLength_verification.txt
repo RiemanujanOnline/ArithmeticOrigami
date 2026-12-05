@@ -1,0 +1,9 @@
+EVERY LENGTH: verification log, 2026-12-04 (the day of this run)
+
+sha256sum -c 4_0_EveryLength.sha256
+f63d4f6ef8ab2cc5ee21672af665ba9ddb19b28a42538cc1b3e3e07e1bcd2bde  4_0_EveryLength.lean
+
+lake build OrigamiArithmetica.«4_0_EveryLength»   (Lean 4.34.1, Mathlib v4.34.1)
+  868 theorems and 59 aliases (a row's theorem under its address, or a second address's statement, named in one line), 0 errors,
+      0 warnings, built in 165 s;
+      axioms: none in 3, and at most Classical.choice, Quot.sound, propext in the other 924

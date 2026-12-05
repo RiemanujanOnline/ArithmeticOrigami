@@ -1,0 +1,9 @@
+FOLDCYCLOPEDIA: verification log, 2026-12-04 (the day of this run)
+
+sha256sum -c 3_0_Foldcyclopedia.sha256
+edb3f0ee832823b96c2ebdbe9c7d4d1e0b0937196c4241ce50870daa8cfefd44  3_0_Foldcyclopedia.lean
+
+lake build OrigamiArithmetica.«3_0_Foldcyclopedia»   (Lean 4.34.1, Mathlib v4.34.1)
+  253 theorems and 34 aliases (a row's theorem under its address, or a second address's statement, named in one line), 0 errors,
+      0 warnings, built in 366 s;
+      axioms: none in 10, and at most Classical.choice, Quot.sound, propext in the other 277

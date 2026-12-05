@@ -1,0 +1,8 @@
+SUNYA: verification log, 2026-12-05 (the day of this run)
+
+sha256sum -c 0_0_Sunya.sha256
+b3564f288dcc165a47d9bbb871d0c16aa79a1d0d4c7d564c2b9ca1fcea381701  0_0_Sunya.lean
+
+lake build OrigamiArithmetica.«0_0_Sunya»   (Lean 4.34.1, Mathlib v4.34.1)
+  383 theorems, 0 errors, 0 warnings, built in 42 s; axioms: none in 42, and at most Classical.choice, Quot.sound, propext in
+      the other 341

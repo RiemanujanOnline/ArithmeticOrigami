@@ -1,0 +1,8 @@
+BIG BANG: verification log, 2026-12-05 (the day of this run)
+
+sha256sum -c 6_0_BigBang.sha256
+b15c70a92aa6e5c478df90d652d71578812a6f4ea538fefbfa08bb153692563a  6_0_BigBang.lean
+
+lake build OrigamiArithmetica.«6_0_BigBang»   (Lean 4.34.1, Mathlib v4.34.1)
+  73 theorems and 17 aliases (a cited theorem, named in one line), 0 errors, 0 warnings, built in 52 s; axioms: none in 17, and at most Classical.choice, Quot.sound, propext in
+      the other 73

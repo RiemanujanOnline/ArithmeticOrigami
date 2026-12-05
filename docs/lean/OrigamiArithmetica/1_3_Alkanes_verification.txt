@@ -1,0 +1,8 @@
+ALKANES: verification log, 2026-12-04 (the day of this run)
+
+sha256sum -c 1_3_Alkanes.sha256
+5728c86151a4c78288d5dd97bcb7eee6f5c56e31f10c1d93481df6ac503c72d9  1_3_Alkanes.lean
+
+lake build OrigamiArithmetica.«1_3_Alkanes»   (Lean 4.34.1, Mathlib v4.34.1)
+  29 theorems and 4 aliases (a cited theorem, named in one line), 0 errors, 0 warnings, built in 125 s; axioms: none in 8, and at most Classical.choice, Quot.sound, propext in
+      the other 25

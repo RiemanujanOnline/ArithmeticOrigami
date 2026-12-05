@@ -1,0 +1,8 @@
+FREE PARAMETERS: verification log, 2026-12-05 (the day of this run)
+
+sha256sum -c 5_0_FreeParameters.sha256
+c906bebe178fe16785d2c0f6f11bb51367a8a7a81d719e9b192f6c560198e8eb  5_0_FreeParameters.lean
+
+lake build OrigamiArithmetica.«5_0_FreeParameters»   (Lean 4.34.1, Mathlib v4.34.1)
+  386 theorems and 14 aliases (a cited theorem, named in one line), 0 errors, 0 warnings, built in 76 s; axioms: none in 97, and at most Classical.choice, Quot.sound, propext in
+      the other 303

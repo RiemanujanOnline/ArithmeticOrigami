@@ -1,4 +1,4 @@
-# Builds the record's 4 Lean files when a push changes them, one file at a time; the 4 files build with no warning.
+# Builds the record's Lean files when a push changes them, one file at a time; they build with no warning.
 name: Lean
 
 on:

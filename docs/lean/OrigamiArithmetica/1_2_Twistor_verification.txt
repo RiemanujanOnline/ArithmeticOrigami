@@ -1,0 +1,8 @@
+TWISTOR: verification log, 2026-12-04 (the day of this run)
+
+sha256sum -c 1_2_Twistor.sha256
+7721d7df42df831d03fba1cca499c7fa96827ceab1a81c0df3db0457370ef01e  1_2_Twistor.lean
+
+lake build OrigamiArithmetica.«1_2_Twistor»   (Lean 4.34.1, Mathlib v4.34.1)
+  18 theorems, 0 errors, 0 warnings, built in 83 s; axioms: none in 0, and at most Classical.choice, Quot.sound, propext in
+      the other 18

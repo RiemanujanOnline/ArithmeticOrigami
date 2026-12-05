@@ -1,0 +1,8 @@
+FIRST FOLD, CURVATURE: verification log, 2026-12-04 (the day of this run)
+
+sha256sum -c 1_4_FirstFoldCurvature.sha256
+d0fe799bac706f94441890f93510e9d5bd469898d38735fc82cca26347fc5281  1_4_FirstFoldCurvature.lean
+
+lake build OrigamiArithmetica.«1_4_FirstFoldCurvature»   (Lean 4.34.1, Mathlib v4.34.1)
+  12 theorems, 0 errors, 0 warnings, built in 73 s; axioms: none in 0, and at most Classical.choice, Quot.sound, propext in
+      the other 12

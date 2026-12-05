@@ -1,0 +1,8 @@
+NUCLEONS: verification log, 2026-12-05 (the day of this run)
+
+sha256sum -c 1_1_Nucleons.sha256
+83a257149344bb559543a860a3442ac5e0854e4f3f8d98b9de17e131e73e0a43  1_1_Nucleons.lean
+
+lake build OrigamiArithmetica.«1_1_Nucleons»   (Lean 4.34.1, Mathlib v4.34.1)
+  16 theorems, 0 errors, 0 warnings, built in 48 s; axioms: none in 2, and at most Classical.choice, Quot.sound, propext in
+      the other 14

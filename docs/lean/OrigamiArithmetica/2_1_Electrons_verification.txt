@@ -1,0 +1,8 @@
+ELECTRONS: verification log, 2026-12-04 (the day of this run)
+
+sha256sum -c 2_1_Electrons.sha256
+a9879b6ae128c65410ac99f266dc7b284ba7a5524d5b87f915f6d3d4a7516a47  2_1_Electrons.lean
+
+lake build OrigamiArithmetica.«2_1_Electrons»   (Lean 4.34.1, Mathlib v4.34.1)
+  17 theorems, 0 errors, 0 warnings, built in 32 s; axioms: none in 0, and at most Classical.choice, Quot.sound, propext in
+      the other 17
